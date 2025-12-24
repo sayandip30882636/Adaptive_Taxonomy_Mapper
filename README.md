@@ -125,8 +125,7 @@ This project focuses on **system design and reasoning clarity**, not on using pr
 ## Author
 
 **Sayandip Ghosh**
-M.Sc. Data Science
-Christ University
+* M.Sc. Data Science
+* Christ University
 
 
-Just tell me.
